@@ -1,0 +1,23 @@
+歡喜唱 使用的開放原始碼元件
+
+【FFmpeg】6.0 分支 commit 37c90f55（只開 mp3、ac3、eac3、aac、opus 聲音解碼器）
+  授權：GNU LGPL 2.1 或更新版（全文見 LGPL-2.1.txt）
+  以獨立的動態函式庫 libffmpegJNI.so 使用，可自行替換。
+  原始碼、編譯腳本與 JNI 包裝程式：
+  https://github.com/jack8609/karaoke-releases/tree/main/licenses/ffmpeg-source
+
+【Apache License 2.0】（全文見 Apache-2.0.txt）
+  AndroidX Media3 1.9.4（exoplayer、ui-compose、FFmpeg 擴充的 Java／JNI 包裝）
+  MPEG-1／MPEG-2 PS 解析（改自 Media3 1.9.4 extractor.ts.Ps*，已註明修改）
+  Jetpack Compose、AndroidX Activity、Lifecycle、Room、DataStore、ProfileInstaller
+  Kotlin 標準函式庫、kotlinx.coroutines、Okio
+  smbj 0.15.0、asn-one 0.6.0（NAS 連線）
+  Guava、Apache Commons IO、Apache Commons Lang 3
+
+【MIT／BSD／Unicode】（全文見 MIT-BSD.txt）
+  slf4j-api 2.0.18、Bouncy Castle 1.85.2、MBassador 1.3.2（MIT）
+  dcerpc 0.12.13（BSD 3-Clause）
+  pinyin-data（MIT）、Unicode Unihan 資料（Unicode License v3）——注音字典
+
+【SIL Open Font License 1.1】（全文見 OFL-1.1.txt）
+  Noto Sans TC 字型（子集）
